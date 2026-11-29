@@ -18,9 +18,9 @@ Currently building retrieval systems over financial documents, and a lab for run
 <!-- SNAPSHOT:START -->
 📦 61 repositories  ·  21 public  ·  **40 private**
 
-✍️ 1,799 commits in the last year  ·  692 in the last 30 days
+✍️ 1,855 commits in the last year  ·  745 in the last 30 days
 
-📈 2,531 contributions since 2013
+📈 2,605 contributions since 2013
 
 🔧 Python · JavaScript · TypeScript · Java
 <!-- SNAPSHOT:END -->
@@ -34,14 +34,26 @@ The contribution calendar below includes private work, so it reads closer to the
 <!-- PROJECTS:START -->
 Repositories I have pushed to in the last 60 days, most recent first.
 
-**system-design-notebook**  
-`TypeScript` · private · Nov 27
-
 **software-factory**  
-`Python` · private · Nov 27
+`Python` · private · Nov 29
 
 **jarvis**  
-`Python` · private · Nov 26
+`Python` · private · Nov 29
+
+**council** — Personal MCP server: decision frameworks as executable tools  
+`Python` · private · Nov 29
+
+**mango**  
+`Python` · private · Nov 28
+
+**mapverse** — Open-world game built from real OpenStreetMap data, starting with HSR Layout, Bengaluru  
+`JavaScript` · private · Nov 28
+
+**doomscroll-vault**  
+`Python` · private · Nov 28
+
+**system-design-notebook**  
+`TypeScript` · private · Nov 27
 
 **investment-research-assistant**  
 `Python` · private · Nov 26
@@ -49,20 +61,8 @@ Repositories I have pushed to in the last 60 days, most recent first.
 **mapverse-deployed** — Mapverse public edition: the open-world game without the super-admin features (deployable)  
 `JavaScript` · private · Nov 25
 
-**mapverse** — Open-world game built from real OpenStreetMap data, starting with HSR Layout, Bengaluru  
-`JavaScript` · private · Nov 25
-
-**doomscroll-vault**  
-`Python` · private · Nov 25
-
 **tarun-company**  
 `Python` · private · Nov 25
-
-**shared-stack** — Map of what my apps share, who uses it, and why  
-`Python` · private · Nov 23
-
-**resume-maker** — project to make resumes  
-`JavaScript` · private · Nov 21
 <!-- PROJECTS:END -->
 
 ### Contact
