@@ -18,9 +18,9 @@ Currently building retrieval systems over financial documents, and a lab for run
 <!-- SNAPSHOT:START -->
 📦 61 repositories  ·  21 public  ·  **40 private**
 
-✍️ 1,892 commits in the last year  ·  684 in the last 30 days
+✍️ 1,896 commits in the last year  ·  678 in the last 30 days
 
-📈 2,673 contributions since 2013
+📈 2,687 contributions since 2013
 
 🔧 Python · JavaScript · TypeScript · Java
 <!-- SNAPSHOT:END -->
@@ -35,10 +35,10 @@ The contribution calendar below includes private work, so it reads closer to the
 Repositories I have pushed to in the last 60 days, most recent first.
 
 **software-factory**  
-`Python` · private · Dec 3
+`Python` · private · Dec 5
 
 **jarvis**  
-`Python` · private · Dec 3
+`Python` · private · Dec 5
 
 **council** — Personal MCP server: decision frameworks as executable tools  
 `Python` · private · Dec 3
