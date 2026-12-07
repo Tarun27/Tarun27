@@ -18,9 +18,9 @@ Currently building retrieval systems over financial documents, and a lab for run
 <!-- SNAPSHOT:START -->
 📦 61 repositories  ·  21 public  ·  **40 private**
 
-✍️ 1,908 commits in the last year  ·  689 in the last 30 days
+✍️ 1,916 commits in the last year  ·  688 in the last 30 days
 
-📈 2,719 contributions since 2013
+📈 2,727 contributions since 2013
 
 🔧 Python · JavaScript · TypeScript · Java
 <!-- SNAPSHOT:END -->
@@ -34,17 +34,23 @@ The contribution calendar below includes private work, so it reads closer to the
 <!-- PROJECTS:START -->
 Repositories I have pushed to in the last 60 days, most recent first.
 
-**investment-research-assistant**  
-`Python` · private · Dec 6
-
 **software-factory**  
 `Python` · private · Dec 6
 
+**mapverse-deployed** — Mapverse public edition: the open-world game without the super-admin features (deployable)  
+`JavaScript` · private · Dec 6
+
+**mapverse** — Open-world game built from real OpenStreetMap data, starting with HSR Layout, Bengaluru  
+`JavaScript` · private · Dec 6
+
 **tarun-company**  
-`Python` · private · Dec 5
+`Python` · private · Dec 6
 
 **shared-stack** — Map of what my apps share, who uses it, and why  
-`Python` · private · Dec 5
+`Python` · private · Dec 6
+
+**investment-research-assistant**  
+`Python` · private · Dec 6
 
 **jarvis**  
 `Python` · private · Dec 5
@@ -52,17 +58,11 @@ Repositories I have pushed to in the last 60 days, most recent first.
 **council** — Personal MCP server: decision frameworks as executable tools  
 `Python` · private · Dec 3
 
-**mapverse** — Open-world game built from real OpenStreetMap data, starting with HSR Layout, Bengaluru  
-`JavaScript` · private · Dec 1
-
 **doomscroll-vault**  
 `Python` · private · Dec 1
 
 **mango**  
 `Python` · private · Nov 28
-
-**system-design-notebook**  
-`TypeScript` · private · Nov 27
 <!-- PROJECTS:END -->
 
 ### Contact
