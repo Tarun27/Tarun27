@@ -18,9 +18,9 @@ Currently building retrieval systems over financial documents, and a lab for run
 <!-- SNAPSHOT:START -->
 📦 61 repositories  ·  21 public  ·  **40 private**
 
-✍️ 1,932 commits in the last year  ·  642 in the last 30 days
+✍️ 1,975 commits in the last year  ·  665 in the last 30 days
 
-📈 2,751 contributions since 2013
+📈 2,799 contributions since 2013
 
 🔧 Python · JavaScript · TypeScript · Java
 <!-- SNAPSHOT:END -->
@@ -37,16 +37,19 @@ Repositories I have pushed to in the last 60 days, most recent first.
 **software-factory**  
 `Python` · private · Dec 9
 
-**flat-engine** — Code-first 3D engine for flats and rooms, driven by a typed JSON model, with an MCP server  
-`TypeScript` · private · Dec 9
-
 **health-tracker**  
 `Python` · private · Dec 9
 
-**mapverse-deployed** — Mapverse public edition: the open-world game without the super-admin features (deployable)  
-`JavaScript` · private · Dec 7
+**flat-engine** — Code-first 3D engine for flats and rooms, driven by a typed JSON model, with an MCP server  
+`TypeScript` · private · Dec 9
 
 **mapverse** — Open-world game built from real OpenStreetMap data, starting with HSR Layout, Bengaluru  
+`JavaScript` · private · Dec 9
+
+**itr-helper**  
+`Python` · private · Dec 9
+
+**mapverse-deployed** — Mapverse public edition: the open-world game without the super-admin features (deployable)  
 `JavaScript` · private · Dec 7
 
 **tarun-company**  
@@ -60,9 +63,6 @@ Repositories I have pushed to in the last 60 days, most recent first.
 
 **jarvis**  
 `Python` · private · Dec 5
-
-**council** — Personal MCP server: decision frameworks as executable tools  
-`Python` · private · Dec 3
 <!-- PROJECTS:END -->
 
 ### Contact
