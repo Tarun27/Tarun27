@@ -18,9 +18,9 @@ Currently building retrieval systems over financial documents, and a lab for run
 <!-- SNAPSHOT:START -->
 📦 61 repositories  ·  21 public  ·  **40 private**
 
-✍️ 2,043 commits in the last year  ·  694 in the last 30 days
+✍️ 2,061 commits in the last year  ·  708 in the last 30 days
 
-📈 2,906 contributions since 2013
+📈 2,930 contributions since 2013
 
 🔧 Python · TypeScript · JavaScript · Java
 <!-- SNAPSHOT:END -->
@@ -35,34 +35,34 @@ The contribution calendar below includes private work, so it reads closer to the
 Repositories I have pushed to in the last 60 days, most recent first.
 
 **software-factory**  
-`Python` · private · Dec 14
+`Python` · private · Dec 15
+
+**system-design-notebook**  
+`TypeScript` · private · Dec 15
+
+**itr-helper**  
+`Python` · private · Dec 15
+
+**health-tracker**  
+`Python` · private · Dec 15
+
+**jarvis**  
+`Python` · private · Dec 15
+
+**mapverse-deployed** — Mapverse public edition: the open-world game without the super-admin features (deployable)  
+`JavaScript` · private · Dec 15
+
+**council** — Personal MCP server: decision frameworks as executable tools  
+`Python` · private · Dec 15
 
 **doomscroll-vault**  
-`Python` · private · Dec 14
+`Python` · private · Dec 15
 
 **flat-engine** — Code-first 3D engine for flats and rooms, driven by a typed JSON model, with an MCP server  
 `TypeScript` · private · Dec 14
 
 **mapverse** — Open-world game built from real OpenStreetMap data, starting with HSR Layout, Bengaluru  
 `JavaScript` · private · Dec 14
-
-**council** — Personal MCP server: decision frameworks as executable tools  
-`Python` · private · Dec 14
-
-**mapverse-deployed** — Mapverse public edition: the open-world game without the super-admin features (deployable)  
-`JavaScript` · private · Dec 14
-
-**mango**  
-`Python` · private · Dec 13
-
-**investment-research-assistant**  
-`Python` · private · Dec 13
-
-**system-design-notebook**  
-`TypeScript` · private · Dec 12
-
-**tarun-portfolio**  
-`JavaScript` · private · Dec 12
 <!-- PROJECTS:END -->
 
 ### Contact
