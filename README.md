@@ -18,9 +18,9 @@ Currently building retrieval systems over financial documents, and a lab for run
 <!-- SNAPSHOT:START -->
 📦 61 repositories  ·  21 public  ·  **40 private**
 
-✍️ 2,061 commits in the last year  ·  690 in the last 30 days
+✍️ 2,100 commits in the last year  ·  717 in the last 30 days
 
-📈 2,930 contributions since 2013
+📈 2,980 contributions since 2013
 
 🔧 Python · TypeScript · JavaScript · Java
 <!-- SNAPSHOT:END -->
@@ -35,15 +35,21 @@ The contribution calendar below includes private work, so it reads closer to the
 Repositories I have pushed to in the last 60 days, most recent first.
 
 **software-factory**  
-`Python` · private · Dec 15
-
-**system-design-notebook**  
-`TypeScript` · private · Dec 15
-
-**itr-helper**  
-`Python` · private · Dec 15
+`Python` · private · Dec 17
 
 **health-tracker**  
+`Python` · private · Dec 17
+
+**flat-engine** — Code-first 3D engine for flats and rooms, driven by a typed JSON model, with an MCP server  
+`TypeScript` · private · Dec 17
+
+**system-design-notebook**  
+`TypeScript` · private · Dec 17
+
+**tarun-company**  
+`Python` · private · Dec 16
+
+**itr-helper**  
 `Python` · private · Dec 15
 
 **jarvis**  
@@ -57,12 +63,6 @@ Repositories I have pushed to in the last 60 days, most recent first.
 
 **doomscroll-vault**  
 `Python` · private · Dec 15
-
-**flat-engine** — Code-first 3D engine for flats and rooms, driven by a typed JSON model, with an MCP server  
-`TypeScript` · private · Dec 14
-
-**mapverse** — Open-world game built from real OpenStreetMap data, starting with HSR Layout, Bengaluru  
-`JavaScript` · private · Dec 14
 <!-- PROJECTS:END -->
 
 ### Contact
