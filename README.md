@@ -18,9 +18,9 @@ Currently building retrieval systems over financial documents, and a lab for run
 <!-- SNAPSHOT:START -->
 📦 62 repositories  ·  21 public  ·  **41 private**
 
-✍️ 2,134 commits in the last year  ·  718 in the last 30 days
+✍️ 2,230 commits in the last year  ·  808 in the last 30 days
 
-📈 3,029 contributions since 2013
+📈 3,131 contributions since 2013
 
 🔧 Python · TypeScript · JavaScript · Java
 <!-- SNAPSHOT:END -->
@@ -34,35 +34,35 @@ The contribution calendar below includes private work, so it reads closer to the
 <!-- PROJECTS:START -->
 Repositories I have pushed to in the last 60 days, most recent first.
 
+**investment-research-assistant**  
+`Python` · private · Dec 20
+
+**health-tracker**  
+`Python` · private · Dec 20
+
+**itr-helper**  
+`Python` · private · Dec 20
+
+**shared-stack** — Map of what my apps share, who uses it, and why  
+`Python` · private · Dec 20
+
+**[tarun-common](https://github.com/Tarun27/tarun-common)** — Small helpers shared by my apps, so each lives in one place  
+`Python` · public · Dec 20
+
 **software-factory**  
-`Python` · private · Dec 19
+`Python` · private · Dec 20
+
+**vps-stack**  
+`Shell` · private · Dec 19
 
 **system-design-notebook**  
 `TypeScript` · private · Dec 19
 
-**vps-stack**  
-`Shell` · private · Dec 18
-
-**itr-helper**  
-`Python` · private · Dec 18
-
-**health-tracker**  
-`Python` · private · Dec 17
+**jarvis**  
+`Python` · private · Dec 19
 
 **flat-engine** — Code-first 3D engine for flats and rooms, driven by a typed JSON model, with an MCP server  
 `TypeScript` · private · Dec 17
-
-**tarun-company**  
-`Python` · private · Dec 16
-
-**jarvis**  
-`Python` · private · Dec 15
-
-**mapverse-deployed** — Mapverse public edition: the open-world game without the super-admin features (deployable)  
-`JavaScript` · private · Dec 15
-
-**council** — Personal MCP server: decision frameworks as executable tools  
-`Python` · private · Dec 15
 <!-- PROJECTS:END -->
 
 ### Contact
