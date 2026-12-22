@@ -18,7 +18,7 @@ Currently building retrieval systems over financial documents, and a lab for run
 <!-- SNAPSHOT:START -->
 📦 62 repositories  ·  21 public  ·  **41 private**
 
-✍️ 2,269 commits in the last year  ·  834 in the last 30 days
+✍️ 2,269 commits in the last year  ·  724 in the last 30 days
 
 📈 3,180 contributions since 2013
 
