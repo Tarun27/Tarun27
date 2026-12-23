@@ -18,9 +18,9 @@ Currently building retrieval systems over financial documents, and a lab for run
 <!-- SNAPSHOT:START -->
 📦 62 repositories  ·  21 public  ·  **41 private**
 
-✍️ 2,269 commits in the last year  ·  724 in the last 30 days
+✍️ 2,315 commits in the last year  ·  632 in the last 30 days
 
-📈 3,180 contributions since 2013
+📈 3,246 contributions since 2013
 
 🔧 Python · TypeScript · JavaScript · Java
 <!-- SNAPSHOT:END -->
@@ -35,19 +35,25 @@ The contribution calendar below includes private work, so it reads closer to the
 Repositories I have pushed to in the last 60 days, most recent first.
 
 **software-factory**  
-`Python` · private · Dec 21
+`Python` · private · Dec 23
+
+**vps-stack**  
+`Shell` · private · Dec 22
+
+**shared-stack** — Map of what my apps share, who uses it, and why  
+`Python` · private · Dec 22
+
+**[tarun-common](https://github.com/Tarun27/tarun-common)** — Small helpers shared by my apps, so each lives in one place  
+`Python` · public · Dec 22
 
 **jarvis**  
-`Python` · private · Dec 20
+`Python` · private · Dec 22
+
+**council** — Personal MCP server: decision frameworks as executable tools  
+`Python` · private · Dec 22
 
 **local-apps-launcher**  
 `Python` · private · Dec 20
-
-**shared-stack** — Map of what my apps share, who uses it, and why  
-`Python` · private · Dec 20
-
-**vps-stack**  
-`Shell` · private · Dec 20
 
 **tarun-portfolio**  
 `JavaScript` · private · Dec 20
@@ -55,13 +61,7 @@ Repositories I have pushed to in the last 60 days, most recent first.
 **tarun-company**  
 `Python` · private · Dec 20
 
-**council** — Personal MCP server: decision frameworks as executable tools  
-`Python` · private · Dec 20
-
 **investment-research-assistant**  
-`Python` · private · Dec 20
-
-**health-tracker**  
 `Python` · private · Dec 20
 <!-- PROJECTS:END -->
 
