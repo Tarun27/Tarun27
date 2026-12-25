@@ -18,9 +18,9 @@ Currently building retrieval systems over financial documents, and a lab for run
 <!-- SNAPSHOT:START -->
 📦 62 repositories  ·  21 public  ·  **41 private**
 
-✍️ 2,384 commits in the last year  ·  688 in the last 30 days
+✍️ 2,611 commits in the last year  ·  862 in the last 30 days
 
-📈 3,333 contributions since 2013
+📈 3,637 contributions since 2013
 
 🔧 Python · TypeScript · JavaScript · Java
 <!-- SNAPSHOT:END -->
@@ -35,34 +35,34 @@ The contribution calendar below includes private work, so it reads closer to the
 Repositories I have pushed to in the last 60 days, most recent first.
 
 **mango**  
-`Python` · private · Dec 24
-
-**council** — Personal MCP server: decision frameworks as executable tools  
-`Python` · private · Dec 24
-
-**tarun-company**  
-`Python` · private · Dec 24
-
-**software-factory**  
-`Python` · private · Dec 24
-
-**shared-stack** — Map of what my apps share, who uses it, and why  
-`Python` · private · Dec 24
+`Python` · private · Dec 25
 
 **jarvis**  
-`Python` · private · Dec 24
+`Python` · private · Dec 25
 
-**flat-engine** — Code-first 3D engine for flats and rooms, driven by a typed JSON model, with an MCP server  
-`TypeScript` · private · Dec 24
+**health-tracker**  
+`Python` · private · Dec 25
 
-**system-design-notebook**  
-`TypeScript` · private · Dec 24
+**mapverse** — Open-world game built from real OpenStreetMap data, starting with HSR Layout, Bengaluru  
+`JavaScript` · private · Dec 25
+
+**work-atlas** — Track the year at work by moving cards, not writing logs  
+`TypeScript` · private · Dec 25
+
+**tarun-portfolio**  
+`JavaScript` · private · Dec 25
 
 **investment-research-assistant**  
-`Python` · private · Dec 24
+`Python` · private · Dec 25
 
-**report-lens**  
-`Python` · private · Dec 24
+**[tarun-common](https://github.com/Tarun27/tarun-common)** — Small helpers shared by my apps, so each lives in one place  
+`Python` · public · Dec 25
+
+**shared-stack** — Map of what my apps share, who uses it, and why  
+`Python` · private · Dec 25
+
+**software-factory**  
+`Python` · private · Dec 25
 <!-- PROJECTS:END -->
 
 ### Contact
