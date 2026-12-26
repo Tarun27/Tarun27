@@ -16,11 +16,11 @@ Currently building retrieval systems over financial documents, and a lab for run
 ### Snapshot
 
 <!-- SNAPSHOT:START -->
-📦 62 repositories  ·  21 public  ·  **41 private**
+📦 63 repositories  ·  21 public  ·  **42 private**
 
-✍️ 2,611 commits in the last year  ·  862 in the last 30 days
+✍️ 2,915 commits in the last year  ·  1,134 in the last 30 days
 
-📈 3,637 contributions since 2013
+📈 4,041 contributions since 2013
 
 🔧 Python · TypeScript · JavaScript · Java
 <!-- SNAPSHOT:END -->
@@ -34,35 +34,35 @@ The contribution calendar below includes private work, so it reads closer to the
 <!-- PROJECTS:START -->
 Repositories I have pushed to in the last 60 days, most recent first.
 
-**mango**  
-`Python` · private · Dec 25
+**software-factory**  
+`Python` · private · Dec 26
 
-**jarvis**  
-`Python` · private · Dec 25
+**system-design-notebook**  
+`TypeScript` · private · Dec 26
 
-**health-tracker**  
-`Python` · private · Dec 25
-
-**mapverse** — Open-world game built from real OpenStreetMap data, starting with HSR Layout, Bengaluru  
-`JavaScript` · private · Dec 25
+**transcriber** — One local Whisper for every project: speech-to-text over HTTP on localhost  
+`Python` · private · Dec 26
 
 **work-atlas** — Track the year at work by moving cards, not writing logs  
-`TypeScript` · private · Dec 25
+`TypeScript` · private · Dec 26
 
-**tarun-portfolio**  
-`JavaScript` · private · Dec 25
+**resume-maker** — project to make resumes  
+`JavaScript` · private · Dec 26
 
-**investment-research-assistant**  
-`Python` · private · Dec 25
-
-**[tarun-common](https://github.com/Tarun27/tarun-common)** — Small helpers shared by my apps, so each lives in one place  
-`Python` · public · Dec 25
+**mango**  
+`Python` · private · Dec 26
 
 **shared-stack** — Map of what my apps share, who uses it, and why  
-`Python` · private · Dec 25
+`Python` · private · Dec 26
 
-**software-factory**  
-`Python` · private · Dec 25
+**itr-helper**  
+`Python` · private · Dec 26
+
+**health-tracker**  
+`Python` · private · Dec 26
+
+**council** — Personal MCP server: decision frameworks as executable tools  
+`Python` · private · Dec 26
 <!-- PROJECTS:END -->
 
 ### Contact
